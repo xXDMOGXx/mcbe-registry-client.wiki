@@ -1,7 +1,7 @@
 # Quick start
 
-1. Install the [host pack](Host-Pack) and enable **Bedrock Registry** on the world.
-2. [Install this client](Installation) and [mcbe-ipc](https://github.com/OmniacDev/MCBE-IPC) (pack-to-pack messaging) in **your** pack.
+1. [Install this client](Installation) and [mcbe-ipc](https://github.com/OmniacDev/MCBE-IPC) (pack-to-pack messaging) in **your** pack.
+2. If you **query** the catalog (`get` / `list` / `match`), a [host pack](Host-Pack) must be enabled on the world. UUID-depend on it only if your addon cannot function without those queries.
 3. Wait until the host answers, register **your** documents, then query:
 
 ```ts
@@ -45,6 +45,6 @@ if (ok) {
 
 `source` is your pack’s id (lowercase, stable across reloads). `kind` is which catalog table you are writing. Vanilla documents are already on the host; the `minecraft:diamond_ore` list call reads those, not something you registered.
 
-`waitReady()` is `false` when the host is missing, slow, or built for a different client.
+`waitReady()` is `false` when the host is missing, slow, or built for a different client. If you only register and never query, use the [Register template](Template) instead.
 
 Next: [Registering](Registering) · [Asking the catalog](Asking-the-Catalog) · [API reference](API-Reference)

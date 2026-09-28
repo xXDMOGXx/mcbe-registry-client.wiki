@@ -12,6 +12,23 @@ Call `dispose()` when you are done (drops discovery listeners).
 
 ---
 
+## `registerFilledKinds(client, source, documents)`
+
+Queues and `register`s each non-empty kind after `waitReady`. Missing host → `{ ok: true }` and no register (no missing-host warn). Invalid `source` → `{ ok: false, err: "bad" }`. Empty kind lists are skipped.
+
+The [register template](Template) calls this. You can call it from your own script:
+
+```ts
+import { createBedrockClient, registerFilledKinds } from "@mcbe-registry/client/bedrock";
+
+const registry = createBedrockClient();
+await registerFilledKinds(registry, "mymod", {
+  item: [{ id: "mymod:widget" }],
+});
+```
+
+---
+
 ## `waitReady(): Promise<boolean>`
 
 

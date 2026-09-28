@@ -4,6 +4,7 @@
 - [Installation](Installation)
 - [Dependencies](Dependencies)
 - [Quick start](Quick-Start)
+- [Register template](Template)
 - [Registering](Registering)
 - [Asking the catalog](Asking-the-Catalog)
 - [API reference](API-Reference)

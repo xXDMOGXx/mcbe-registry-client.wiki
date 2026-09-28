@@ -2,7 +2,7 @@
 
 Vanilla Minecraft documents are already on the host (items, blocks, fluids, loot, recipes, tags, and the rest). Register only **your** pack’s documents.
 
-`source` is a stable id for your pack: start with a letter, then letters, digits, or `_`. Call `register` every world load after `waitReady()`. Omit `source` only for data that should vanish when the session ends.
+`source` is a stable id for your pack: start with a letter, then letters, digits, or `_`. Call `register` every world load after `waitReady()`. Omit `source` only for data that should vanish when the session ends. Fill-in lists without writing these calls: [Register template](Template).
 
 Each `kind` is its own table. Queue with `add`, then `register` with the same `kind`. A second `register` for that `source` and `kind` **replaces** that table.
 

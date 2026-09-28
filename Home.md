@@ -10,8 +10,9 @@ Vanilla Minecraft content is already on the host. Register only what your pack a
 
 1. [Installation](Installation)
 2. [Quick start](Quick-Start)
-3. [Registering](Registering)
-4. [Asking the catalog](Asking-the-Catalog)
+3. [Register template](Template)
+4. [Registering](Registering)
+5. [Asking the catalog](Asking-the-Catalog)
 
 **Also**
 
@@ -26,6 +27,7 @@ Vanilla Minecraft content is already on the host. Register only what your pack a
 
 - npm: [@mcbe-registry/client](https://www.npmjs.com/package/@mcbe-registry/client)
 - Single-file client (no bundler): `bedrock-registry-client.js` [on GitHub Releases](https://github.com/xXDMOGXx/mcbe-registry-client/releases)
+- Register template (fill-in, no query): `bedrock-registry-register.js` on the same Release
 - Pack-to-pack messaging: [mcbe-ipc](https://github.com/OmniacDev/MCBE-IPC) (required in your pack; see [Dependencies](Dependencies))
 - Host pack: [CurseForge — Bedrock Registry](https://www.curseforge.com/minecraft-bedrock/addons/bedrock-registry)
 
