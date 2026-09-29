@@ -37,4 +37,4 @@ Two host packs enabled, or a mod that copied the host’s scripts. Keep a single
 
 ## Old `@mcbe-reciperegistry/client`
 
-That package speaks `reciperegistry.*`. This host answers `bedrockregistry.*` (schema 4) only. Install `@mcbe-registry/client` instead.
+That package speaks `reciperegistry.*`. This host answers `bedrockregistry.*` (schema 5) only. Install `@mcbe-registry/client` instead.

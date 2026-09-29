@@ -16,7 +16,7 @@ If a Bedrock Registry host is already in the world (another pack queries the cat
 
 npm: keep the template, change its client import to `@mcbe-registry/client/bedrock`.
 
-Fluid and gas `amount` values use `BOTTLE`, `BUCKET`, and `mb(n)` from the client (do not hardcode). The loot example lists netherite, diamond, and iron pickaxes on `tools`.
+Fluid and gas `amount` values use `BOTTLE`, `BUCKET`, and `mb(n)` from the client (do not hardcode). Loot `chance` is percent **0–100** (`100` = always). The loot example lists netherite, diamond, and iron pickaxes on `tools`.
 
 Pack document: `id` is `get("pack", id)`; document `source` is the pack list index; `namespace` is the `mymod:` prefix on type ids. `SOURCE` on `register` is who owns every table in persist. The template sets `id` / `source` / `namespace` to `SOURCE`.
 

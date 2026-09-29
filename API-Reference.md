@@ -140,4 +140,4 @@ mb(1);
 toMb(BUCKET);
 ```
 
-`LOOT_TOOL_NONE` is `"none"` (empty hand on loot `tools`). Use `BOTTLE`, `BUCKET`, and `mb` instead of raw numbers.
+`LOOT_TOOL_NONE` is `"none"` (empty hand on loot `tools`). Use `BOTTLE`, `BUCKET`, and `mb` instead of raw numbers. Loot `chance` is percent **0–100** (`100` = always).

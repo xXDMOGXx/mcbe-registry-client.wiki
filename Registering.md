@@ -33,7 +33,7 @@ registry.add("recipe", {
 await registry.register({ source: "mymod", kind: "recipe" });
 ```
 
-`BOTTLE`, `BUCKET`, and `mb(n)` (whole millibuckets) are exports of `@mcbe-registry/client`. Fluid and gas `amount` values must be integers.
+`BOTTLE`, `BUCKET`, and `mb(n)` (whole millibuckets) are exports of `@mcbe-registry/client`. Fluid and gas `amount` values must be integers. Loot `chance` is percent 0–100 (`100` = always).
 
 `addRecipe` / `clearRecipes` are shortcuts for `kind: "recipe"` only. Prefer `add` + `kind` so every table uses the same pattern.
 
